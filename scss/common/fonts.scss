@@ -1,0 +1,14 @@
+@font-face {
+    font-family: "Montserrat"; /* Имя, которое вы будете использовать */
+    src: url("../../fonts/Montserrat-Regular.ttf") format("truetype");
+    font-weight: 400; /* Укажите начертание (normal, bold и т.д.) */
+    font-style: normal; /* Укажите стиль (normal, italic) */
+    font-display: auto;
+  }
+  @font-face {
+    font-family: "OpenSans"; /* Имя, которое вы будете использовать */
+    src: url("../../fonts/OpenSans-Regular.ttf") format("truetype");
+    font-weight: 400; /* Укажите начертание (normal, bold и т.д.) */
+    font-style: normal; /* Укажите стиль (normal, italic) */
+    font-display: auto;
+  }

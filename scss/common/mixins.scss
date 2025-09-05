@@ -1,0 +1,23 @@
+@mixin d-flex($justufy, $align){
+    display: flex;
+    justify-content: $justufy;
+    align-items: $align;
+}
+
+@mixin fonts($fonst, $weight, $size){
+    font-family: $fonst;
+    font-weight: $weight;
+    font-size: $size;
+}
+
+
+@mixin button() {
+width: 176px;
+height: 45px;     
+border-color: #4C3DB2;
+border-width: 0.1em;
+background-color: #fff;
+text-transform: uppercase;
+cursor: pointer;
+@include fonts(Montserrat, 700, 8px)
+}

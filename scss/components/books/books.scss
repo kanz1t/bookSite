@@ -1,0 +1,74 @@
+@use '../../common/mixins.scss' as s ;
+
+.books-list{
+    margin-left: -120px;
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.buttonLoadBook{
+    @include s.button 
+}
+
+.card{
+    @include s.d-flex(center,center);
+    width: 424px;
+    height: 300px;
+    margin-bottom: 96px;
+    margin-left: 76px;
+}
+.info-book{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 36px;
+    height: 200px;
+    justify-content: space-evenly;
+}
+
+
+.autor{
+    @include s.fonts("OpenSans",400,10px);
+    color: #1C2A39;
+}
+.titleBook{
+    @include s.fonts("OpenSans",700,16px);
+    color: #1C2A39;
+}
+
+.description_book{
+    @include s.fonts("OpenSans",400,10px);
+    color: #5C6A79;
+
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  height: 3.9em;
+}
+
+.bookImg{
+    width: 212px;
+    height: 300px;
+}
+.reviews{
+    @include s.fonts("OpenSans",400,10px);
+    color: #5C6A79;
+}
+.price{
+    @include s.fonts("Montserrat",700,13px);  
+    color: #1C2A39;
+}
+
+.button{
+    @include s.button;  
+}
+
+.loadMoreBtnBlock{
+    
+    @include s.d-flex(center,center);
+    margin-left: -200px;
+    margin-bottom: 74px;
+
+}

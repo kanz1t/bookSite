@@ -1,0 +1,10 @@
+@use "importer" as s;
+
+
+
+body{
+    @include s.d-flex(center,center);
+    flex-direction: column;
+    max-width:1440px;
+    margin: 0 auto
+}

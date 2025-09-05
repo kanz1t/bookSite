@@ -1,0 +1,39 @@
+@use '../../common/mixins.scss' as s ;
+
+header{
+    @include s.d-flex(space-around, center);
+    width: 1346px;
+    margin: 0 auto;
+}
+
+.logo{
+    @include s.fonts('Montserrat',700,24px)
+}
+
+
+.navList{
+
+    @include s.d-flex(center, center);
+ 
+
+    & li {
+        @include s.fonts("Montserrat",700,10px);
+        margin: 20px;
+        list-style: none;
+        color: #5C6A79;
+        text-transform: uppercase;
+        cursor: pointer;
+        
+        &:hover{
+            @include s.fonts("Montserrat",900,10px);
+            color: #1C2A39;
+        }
+    }
+
+}
+
+.navIcon{
+    width: 120px;
+    @include s.d-flex(space-around, center);
+    
+}
